@@ -1,0 +1,71 @@
+body {
+    background-color: black;
+}
+
+@keyframes cambiarColor {
+    0%   { color: red; }
+    10%  { color: orange; }
+    20%  { color: yellow; }
+    30%  { color: green; }
+    40%  { color: cyan; }
+    50%  { color: blue; }
+    60%  { color: indigo; }
+    70%  { color: violet; }
+    80%  { color: pink; }
+    90%  { color: gold; }
+    100% { color: white; }
+}
+
+.color-animado {
+    animation: cambiarColor 10s infinite;
+}
+
+
+img {
+    border: 5px solid white; 
+    width:300px;
+    height:250px;
+    border-radius: 12px;  
+    padding: 4px;          
+}
+
+body{
+    
+    color:white;
+    font-size: 20px;
+    margin:40px;
+    font-family: arial,sans-serif;
+    margin: 10px;
+    padding: 10px;
+border:2px solid orange;
+border-radius: 50px;
+max-width: 1200px;
+margin: 20px auto;
+padding: 10px;
+  
+.text-justify{
+     text-align:justify;
+}
+
+.boton-moderno {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 16px;
+    border: 2px solid #333;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+    margin: 8px 0;
+}
+
+.boton-moderno:hover {
+    background: #333;
+    transform: scale(1.03);
+}
+
+}
